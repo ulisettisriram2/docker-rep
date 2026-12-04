@@ -1,2 +1,5 @@
 FROM almalinux:9
-RUN dnf install nginx -y
+ENV name="sriram" \
+    age="30" \
+    city="Hyderabad" 
+CMD ["sleep", "300"]
