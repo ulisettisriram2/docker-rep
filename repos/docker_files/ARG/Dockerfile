@@ -1,4 +1,5 @@
-FROM almalinux:9
+ARG version=9
+FROM almalinux:$version
 ARG course=devops\
     trainer=siva \
     duration=3months
