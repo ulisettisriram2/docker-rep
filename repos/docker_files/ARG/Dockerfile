@@ -6,3 +6,4 @@ ENV course=$course \
     trainer=$trainer \
     duration=$duration
 RUN echo "Course Name: $course, Trainer Name: $trainer, Duration: $duration "
+CMD ["sleep","300"]
